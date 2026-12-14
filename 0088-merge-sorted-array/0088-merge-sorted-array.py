@@ -3,10 +3,10 @@ class Solution:
         """
         Do not return anything, modify nums1 in-place instead.
         """
-      
-        i = m - 1
-        j = n - 1
-        k = m + n - 1
+
+        i = m - 1  # num1 length with valid numbers is 2 idx
+        j = n - 1  # num2 length 2 idx
+        k = m + n - 1  # length of num1
 
         while j >= 0:
             if i >= 0 and nums1[i] > nums2[j]:
