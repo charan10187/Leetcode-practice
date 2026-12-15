@@ -8,9 +8,10 @@ class Solution:
             count+=1
             floor+=count
         
-        # while (count*(count+1)//2<n):
             # here i used mathimatical formula 
             # k(k+1)/2<n
-    
+        # while (count*(count+1)//2<n):
             # count+=1
+
+            
         return count
