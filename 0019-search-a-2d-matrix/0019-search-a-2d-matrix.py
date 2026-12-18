@@ -1,5 +1,7 @@
 class Solution:
     def searchMatrix(self, matrix: list[list[int]], target: int) -> bool:
+
+        # two pointer 
         row = len(matrix)
         cols = len(matrix[0])
 
